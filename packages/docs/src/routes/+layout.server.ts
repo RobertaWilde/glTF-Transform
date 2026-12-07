@@ -49,6 +49,7 @@ export const load: LayoutServerLoad = () => {
 						{ text: 'Concepts', href: '/concepts' },
 						{ text: 'Extensions', href: '/extensions' },
 						{ text: 'Functions', href: '/functions' },
+						{ text: 'Caching', href: '/caching' },
 					],
 					subsections: [],
 				},
@@ -116,6 +117,10 @@ export const load: LayoutServerLoad = () => {
 						{
 							title: 'Utilities',
 							items: coreExports.filter(({ category }) => category === 'Utilities'),
+						},
+						{
+							title: 'Caching',
+							items: coreExports.filter(({ category }) => category === 'Caching'),
 						},
 					],
 				},

@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid72151",
+  "B": "/home/dev/feedback/uid72151",
+  "sha": "a3c2504b96986c0350d5f55ba375b705f1ca6fc2",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "donmccurdy",
+    "repo": "glTF-Transform",
+    "sha": "a3c2504b96986c0350d5f55ba375b705f1ca6fc2"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "glTF-Transform",
+    "cloneUrl": "https://github.com/RobertaWilde/glTF-Transform.git"
+  },
+  "at": "2026-12-07T17:49:16.740Z"
+}

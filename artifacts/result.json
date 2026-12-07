@@ -1,0 +1,24 @@
+{
+  "uid": "72151",
+  "harness": "Codex CLI",
+  "snapshotUrl": "https://github.com/RobertaWilde/glTF-Transform/commit/a3c2504b96986c0350d5f55ba375b705f1ca6fc2",
+  "harnessVersion": "codex-cli 0.167.2",
+  "operatingSystem": "Ubuntu 26.04.1 LTS",
+  "operatingSystemCell": [
+    "MacOS/Linux"
+  ],
+  "outputDirectory": "/home/dev/feedback/uid72151",
+  "wslDistro": "Ubuntu-26.04",
+  "B": {
+    "success": true,
+    "side": "B",
+    "distro": "Ubuntu-26.04",
+    "sessionId": "01a24e08-0d33-7da2-ad31-1df91b227755",
+    "turnId": "01a24e08-0d44-71d3-aec6-3eff9885b461",
+    "commitSha": "3047e362c806f2ef439432f832249f42c4ab8e93",
+    "commitUrl": "https://github.com/RobertaWilde/glTF-Transform/commit/3047e362c806f2ef439432f832249f42c4ab8e93",
+    "remoteBranch": "72151-B",
+    "tracePath": "/home/dev/feedback/uid72151/artifacts/trace.jsonl",
+    "attempts": 1
+  }
+}

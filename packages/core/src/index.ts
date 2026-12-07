@@ -1,4 +1,5 @@
 export { Graph, GraphEdge, type Ref, RefList, RefMap, RefSet } from 'property-graph';
+export * from './cache/index.js';
 export {
 	type bbox,
 	ComponentTypeToTypedArray,
